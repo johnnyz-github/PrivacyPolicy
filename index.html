@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cue &amp; Court</title>
+<meta name="description" content="Legal and support pages for the Cue &amp; Court offline scoring app.">
+<style>
+  :root {
+    --baize: #0b3d2a;
+    --ink: #16241f;
+    --muted: #5b6b64;
+    --accent: #b52635;
+    --line: #dfe6e2;
+    --panel: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+    background: #f4f7f5;
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main {
+    max-width: 46rem;
+    margin: 0 auto;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 2.25rem 2rem 2.75rem;
+    box-shadow: 0 1px 2px rgba(11, 61, 42, .06), 0 8px 24px rgba(11, 61, 42, .05);
+  }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 1.25rem; margin-bottom: 1.75rem; }
+  .mark {
+    display: inline-block;
+    width: .75rem; height: .75rem;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: inset -3px -3px 0 rgba(255, 255, 255, .35);
+    margin-right: .5rem;
+    vertical-align: baseline;
+  }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 .5rem; letter-spacing: -.01em; }
+  p, li { margin: .6rem 0; }
+  .meta { color: var(--muted); font-size: .9rem; margin: 0; }
+  a { color: var(--baize); text-underline-offset: 2px; }
+  ul.pages { list-style: none; padding: 0; margin: 1.75rem 0 0; }
+  ul.pages li { border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.15rem; margin: .75rem 0; }
+  ul.pages a { font-weight: 600; font-size: 1.05rem; text-decoration: none; }
+  ul.pages a:hover { text-decoration: underline; }
+  ul.pages span { display: block; color: var(--muted); font-size: .92rem; margin-top: .2rem; }
+  footer {
+    max-width: 46rem;
+    margin: 1.25rem auto 0;
+    color: var(--muted);
+    font-size: .85rem;
+    text-align: center;
+  }
+  @media (max-width: 480px) {
+    body { padding: 1rem .75rem 2.5rem; }
+    main { padding: 1.5rem 1.15rem 2rem; border-radius: 10px; }
+    h1 { font-size: 1.35rem; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    main { border: 0; box-shadow: none; padding: 0; max-width: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1><span class="mark" aria-hidden="true"></span>Cue &amp; Court</h1>
+    <p class="meta">Offline scoring for snooker, pool and four racket sports.</p>
+  </header>
+
+  <ul class="pages">
+    <li>
+      <a href="./privacy-policy.html">Privacy Policy</a>
+      <span>What the app stores on your device, which permissions it asks for, and what never leaves your phone.</span>
+    </li>
+    <li>
+      <a href="./support.html">Support</a>
+      <span>How to score by voice, share a match between two phones, back up your data, and report a problem.</span>
+    </li>
+  </ul>
+</main>
+<footer>Cue &amp; Court · <a href="mailto:zhou70@gmail.com">zhou70@gmail.com</a></footer>
+</body>
+</html>
